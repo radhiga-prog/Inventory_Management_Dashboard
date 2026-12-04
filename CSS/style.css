@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background-color: #172554;
+    position: fixed;
+    padding: 10px;
+}
+
+.sidebar h3 {
+    font-weight: bold;
+}
+
+.sidebar a {
+    display: block;
+    color: #dbeafe;
+    text-decoration: none;
+    padding: 13px 20px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    padding: 25px;
+}
+
+.topbar {
+    background-color: white;
+    padding: 18px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.topbar h4 {
+    margin: 0;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.dashboard-card p {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.dashboard-card h3 {
+    color: #172554;
+    font-weight: bold;
+}
+
+/* Tables */
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.table th {
+    background-color: #eff6ff;
+    color: #172554;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background-color: #2563eb;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        margin-left: 180px;
+        width: calc(100% - 180px);
+        padding: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .sidebar {
+        width: 65px;
+        padding: 5px;
+    }
+
+    .sidebar h3 {
+        font-size: 12px;
+    }
+
+    .sidebar a {
+        font-size: 10px;
+        padding: 12px 3px;
+        text-align: center;
+    }
+
+    .main-content {
+        margin-left: 65px;
+        width: calc(100% - 65px);
+    }
+}
